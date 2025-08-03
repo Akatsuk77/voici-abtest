@@ -4,5 +4,10 @@ channels:
   - conda-forge
 dependencies:
   - xeus-python
+  - python=3.11
+  - pip
+  - numpy
+  - scipy
   - pandas
-  - bqplot
+  - matplotlib
+  - ipywidgets
